@@ -1,0 +1,18 @@
+{
+  "name": "ai-model-cost",
+  "version": "1.0.0",
+  "description": "CLI tool to compare AI API pricing across all major providers. See which model is cheapest for your use case.",
+  "main": "index.js",
+  "bin": {
+    "ai-model-cost": "./index.js"
+  },
+  "keywords": [
+    "ai", "api", "pricing", "deepseek", "openai", "claude", "gemini",
+    "cost-comparison", "llm", "developer-tool"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AdamXiao-eolab/ai-model-cost"
+  }
+}
